@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторная работа №9 — Fetch API / AJAX</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <p class="eyebrow">ЛАБОРАТОРНАЯ РАБОТА №9</p>
+      <h1>Асинхронные запросы: Fetch API / AJAX</h1>
+      <p class="subtitle">Выполнил: Гапуров Амир</p>
+    </header>
+    <nav class="tabs" aria-label="Выбор уровня">
+      <button class="tab active" data-level="basic">Базовый</button>
+      <button class="tab" data-level="medium">Средний</button>
+      <button class="tab" data-level="advanced">Повышенный</button>
+    </nav>
+    <section class="panel">
+      <div class="section-head">
+        <div>
+          <h2 id="levelTitle">Базовый уровень — публикации</h2>
+          <p id="levelDescription">Загрузка первых 10 публикаций: ID и заголовок.</p>
+        </div>
+        <button id="reload" class="secondary">Повторить запрос</button>
+      </div>
+      <div id="controls" class="controls"></div>
+      <p id="status" class="status" role="status">Готово к загрузке.</p>
+      <div id="summary" class="summary"></div>
+      <div id="results" class="results"></div>
+    </section>
+    <footer>Данные предоставляются учебным API JSONPlaceholder.</footer>
+  </main>
+</body>
+</html>
